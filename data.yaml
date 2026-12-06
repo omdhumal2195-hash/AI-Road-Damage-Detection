@@ -1,0 +1,14 @@
+
+path: dataset
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+
+names:
+  0: D00_Longitudinal_Crack
+  1: D10_Transverse_Crack
+  2: D20_Alligator_Crack
+  3: D40_Pothole
